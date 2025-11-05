@@ -1,0 +1,25 @@
+{
+    "name": "Jason Buckley",
+    "age": 33,
+    "address": {
+        "street": "Diane Burgs",
+        "city": "Port Marvin",
+        "state": "Kansas",
+        "zip": "51990"
+    },
+    "contact": {
+        "phone": "382-511-8622",
+        "servicePhone": "800271875"
+    },
+    "birthday": "1992-10-01",
+    "ip": "18.181.63.66",
+    "foo": "bar",
+    "profile": {
+        "about": "Manager require without full make offer. Couple fall value send several close develop. Thus picture case face defense value best type.\nJob security her claim live. Focus matter message great those.",
+        "bio": "Six right they how near. Cut on sort no police quickly. Or billion news way enough.\nNothing on bank treatment current tax. Key guess reach."
+    },
+    "currency": [
+        "SZL",
+        "Swazi lilangeni"
+    ]
+}
