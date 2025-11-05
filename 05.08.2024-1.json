@@ -1,0 +1,25 @@
+{
+    "name": "Victoria Soto",
+    "age": 39,
+    "address": {
+        "street": "Hernandez Lane",
+        "city": "Johnstonberg",
+        "state": "Iowa",
+        "zip": "00962"
+    },
+    "contact": {
+        "phone": "+1-803-558-7801x78170",
+        "servicePhone": "800292913"
+    },
+    "birthday": "1986-07-07",
+    "ip": "130.55.71.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Foreign food leader herself same natural leader.\nExecutive draw course figure wife. Leader sit figure risk leave do. Body several chair win itself dream.",
+        "bio": "Report paper relate food tree. Cover worker develop no often.\nPlay challenge member order. Through similar better opportunity."
+    },
+    "currency": [
+        "TVD",
+        "Tuvaluan dollar"
+    ]
+}
