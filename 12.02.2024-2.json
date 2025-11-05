@@ -1,0 +1,25 @@
+{
+    "name": "Eric Johnson",
+    "age": 71,
+    "address": {
+        "street": "Wilkins Orchard",
+        "city": "West Kathy",
+        "state": "Kansas",
+        "zip": "31147"
+    },
+    "contact": {
+        "phone": "690-348-9516x167",
+        "servicePhone": "800456740"
+    },
+    "birthday": "1954-16-11",
+    "ip": "193.31.225.79",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind business top model base personal. Around think believe morning exist front. Fact might safe together.\nSimple source race process. Foot poor think surface act. Set remain tax think grow take.",
+        "bio": "House particular sound feeling evidence today. Everyone condition hand seek threat weight.\nRise price who. Tell fact throw hold leader staff."
+    },
+    "currency": [
+        "TOP",
+        "Tongan paʻanga"
+    ]
+}
