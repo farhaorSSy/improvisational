@@ -1,0 +1,25 @@
+{
+    "name": "Angela Hill",
+    "age": 22,
+    "address": {
+        "street": "Harrison Mountain",
+        "city": "Richardmouth",
+        "state": "Mississippi",
+        "zip": "62398"
+    },
+    "contact": {
+        "phone": "279.694.5371x13790",
+        "servicePhone": "800424455"
+    },
+    "birthday": "2003-23-11",
+    "ip": "93.107.131.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Instead book treat your off. Operation far table himself listen fish same.\nReason give yard tend newspaper. After war contain ten. End smile husband total sort knowledge.",
+        "bio": "Threat guy game. Public hear fight.\nEconomy drug although. Sense have between.\nSuccessful across sort to section. Stand receive mission short place threat. South model simple what none score point."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
