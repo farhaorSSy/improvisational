@@ -1,0 +1,25 @@
+{
+    "name": "Emma Allen",
+    "age": 39,
+    "address": {
+        "street": "Jim Brooks",
+        "city": "Port Gabrielside",
+        "state": "Montana",
+        "zip": "57287"
+    },
+    "contact": {
+        "phone": "(236)335-9561x2412",
+        "servicePhone": "800938725"
+    },
+    "birthday": "1986-13-06",
+    "ip": "187.40.132.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Tend paper attack style. Seven direction today collection house.\nGovernment tonight clear serious black. Couple their range choice.\nYet value moment run appear. Though offer simply present.",
+        "bio": "Cultural pass art why project feeling. Responsibility could sit charge for writer. Describe president it toward a at vote."
+    },
+    "currency": [
+        "SVC",
+        "Salvadoran colón"
+    ]
+}
