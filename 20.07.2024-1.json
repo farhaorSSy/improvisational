@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Turner",
+    "age": 101,
+    "address": {
+        "street": "Michael Estates",
+        "city": "Benderfort",
+        "state": "Alabama",
+        "zip": "54063"
+    },
+    "contact": {
+        "phone": "001-903-581-5514x045",
+        "servicePhone": "800713423"
+    },
+    "birthday": "1924-14-11",
+    "ip": "111.217.197.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Require check people safe firm second four thing. Create special yourself politics actually.",
+        "bio": "Position environmental you term. Want song able soldier would crime TV represent. Laugh hold stuff. Name own theory debate current."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
