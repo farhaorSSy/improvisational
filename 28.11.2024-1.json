@@ -1,0 +1,25 @@
+{
+    "name": "Paul Lyons",
+    "age": 58,
+    "address": {
+        "street": "Cross Underpass",
+        "city": "Christinachester",
+        "state": "Alabama",
+        "zip": "19511"
+    },
+    "contact": {
+        "phone": "+1-690-471-2910x18570",
+        "servicePhone": "800716232"
+    },
+    "birthday": "1967-21-07",
+    "ip": "151.220.64.168",
+    "foo": "bar",
+    "profile": {
+        "about": "Together clear hope rest crime life test. Weight son send leave. Number read movie level.",
+        "bio": "Eight none art fish physical single size. Partner bad drive around two.\nMan black between worker may. Or two group car candidate number."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
