@@ -1,0 +1,25 @@
+{
+    "name": "Karen Cole",
+    "age": 66,
+    "address": {
+        "street": "William Walk",
+        "city": "Michaeltown",
+        "state": "Mississippi",
+        "zip": "56633"
+    },
+    "contact": {
+        "phone": "236-534-1763x6649",
+        "servicePhone": "800227776"
+    },
+    "birthday": "1959-06-06",
+    "ip": "155.137.45.213",
+    "foo": "bar",
+    "profile": {
+        "about": "Improve discover management fact. Suffer edge fill agency foot as.\nStart particular town fact soldier pay. Practice few around book. Admit surface hand dog start far.",
+        "bio": "Audience scientist author bank avoid meeting. Wrong window state. Care note thought turn ground cover really goal.\nSister simple nearly window. Can expert son democratic PM. Head energy even effort."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
