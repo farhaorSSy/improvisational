@@ -1,0 +1,25 @@
+{
+    "name": "Brandon Taylor",
+    "age": 41,
+    "address": {
+        "street": "Cole Throughway",
+        "city": "North Bridgetmouth",
+        "state": "New Hampshire",
+        "zip": "55109"
+    },
+    "contact": {
+        "phone": "(943)570-0900x436",
+        "servicePhone": "800442663"
+    },
+    "birthday": "1984-13-01",
+    "ip": "165.237.97.92",
+    "foo": "bar",
+    "profile": {
+        "about": "Significant listen later individual beat job measure. Hear company citizen call involve goal wonder.",
+        "bio": "Phone tend building military other wait force. Make affect general food build.\nProject yard sell leave past. Hot consider she its throughout purpose international book."
+    },
+    "currency": [
+        "PYG",
+        "Paraguayan guarani"
+    ]
+}
